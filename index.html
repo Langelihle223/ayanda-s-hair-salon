@@ -4,57 +4,94 @@
 <title>Ayanda's Hair Salon</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-body { font-family: Arial; margin: 0; background: #fff5f8; color: #333; text-align: center; }
-.header { background: #d63384; color: white; padding: 40px 20px; }
-.header h1 { font-size: 32px; margin: 0; }
-.header p { font-size: 16px; }
-.box { background: white; max-width: 600px; margin: 20px auto; padding: 25px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
-h2 { color: #d63384; }
-.service { background: #fff0f5; padding: 12px; margin: 10px 0; border-radius: 8px; font-weight: bold; }
-.btn { display: inline-block; background: #d63384; color: white; padding: 14px 25px; border-radius: 25px; text-decoration: none; font-weight: bold; margin-top: 10px; }
-input, select { width: 90%; padding: 12px; margin: 8px 0; border: 1px solid #ddd; border-radius: 8px; }
-.footer { padding: 20px; font-size: 13px; color: #888; }
+body{font-family:Arial;margin:0;background:#fff5f8;text-align:center}
+header{background:#d63384;color:white;padding:40px 20px}
+header h1{margin:0;font-size:32px}
+.btn{background:white;color:#d63384;padding:12px 25px;border-radius:25px;text-decoration:none;font-weight:bold;display:inline-block;margin-top:15px}
+.card{background:white;max-width:500px;margin:15px auto;padding:15px;border-radius:15px;box-shadow:0 2px 8px #ddd}
+.card img{width:100%;height:220px;object-fit:cover;border-radius:12px}
+.card h3{margin:10px 0 5px}
+.card p{color:#555}
+form{background:white;max-width:500px;margin:20px auto;padding:20px;border-radius:15px;text-align:left}
+input,select{width:100%;padding:12px;margin:8px 0;border:1px solid #ddd;border-radius:8px;box-sizing:border-box}
+button{background:#d63384;color:white;border:none;padding:14px;width:100%;border-radius:25px;font-size:16px;font-weight:bold}
+footer{padding:20px;color:#777;font-size:14px}
 </style>
 </head>
 <body>
 
-<div class="header">
+<header>
 <h1>AYANDA'S HAIR SALON</h1>
 <p>Look Good. Feel Confident. In Johannesburg.</p>
-<a href="#booking" class="btn" style="background:white; color:#d63384;">Book Now</a>
-</div>
+<a class="btn" href="#book">Book Now</a>
+</header>
 
-<div class="box">
 <h2>OUR SERVICES</h2>
-<div class="service">💇‍♀️ Braids - R250 from</div>
-<div class="service">✨ Weave Install - R350 from</div>
-<div class="service">💆‍♀️ Wash & Blow - R150</div>
-<div class="service">🎨 Colour & Dye - R300 from</div>
-<div class="service">💅 Nails + Hair Combo - R400</div>
-<p>Walk-ins welcome! Open Mon - Sat, 8am - 6pm</p>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=800">
+<h3>Braids - R250 from</h3>
+<p>Neat, long-lasting braids</p>
 </div>
 
-<div class="box" id="booking">
-<h2>BOOK YOUR APPOINTMENT</h2>
-<p>Fill this in and we will confirm on WhatsApp</p>
-<input type="text" placeholder="Your Name">
-<input type="text" placeholder="Your Phone / WhatsApp">
-<select>
-<option>Choose Service</option>
-<option>Braids</option>
-<option>Weave Install</option>
-<option>Wash & Blow</option>
-<option>Colour & Dye</option>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=800">
+<h3>Weave Install - R350 from</h3>
+<p>Natural look, secure install</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=800">
+<h3>Wash & Blow - R150</h3>
+<p>Fresh wash and silky blow</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?w=800">
+<h3>Colour & Dye - R300 from</h3>
+<p>Bold colour, healthy hair</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800">
+<h3>Nails + Hair Combo - R400</h3>
+<p>Full glam in one visit</p>
+</div>
+
+<p>Walk-ins welcome! Open Mon - Sat: 8am - 6pm</p>
+
+<form id="book" onsubmit="bookNow(event)">
+<h2 style="text-align:center;color:#d63384">BOOK YOUR APPOINTMENT</h2>
+<p style="text-align:center">Fill this in and we will confirm on WhatsApp</p>
+<input id="name" placeholder="Your Name" required>
+<input id="phone" placeholder="Your Phone / WhatsApp" required>
+<select id="service">
+<option>Braids - R250</option>
+<option>Weave Install - R350</option>
+<option>Wash & Blow - R150</option>
+<option>Colour & Dye - R300</option>
+<option>Nails + Hair Combo - R400</option>
 </select>
-<input type="date">
-<br>
-<a href="#" class="btn">Confirm Booking</a>
-<p style="font-size:13px; color:#888;">Location: Johannesburg, South Africa</p>
-</div>
+<input id="date" type="date" required>
+<button type="submit">Confirm Booking on WhatsApp</button>
+</form>
 
-<div class="footer">
-Made by Ayanda Langelihle Mahlambi | <a href="https://github.com/Langelihle223">GitHub</a>
-</div>
+<footer>
+Location: Johannesburg, South Africa<br>
+Made by Ayanda | <a href="https://github.com/Langelihle223">GitHub</a>
+</footer>
+
+<script>
+function bookNow(e){
+e.preventDefault();
+var name=document.getElementById('name').value;
+var phone=document.getElementById('phone').value;
+var service=document.getElementById('service').value;
+var date=document.getElementById('date').value;
+var msg="Hi Ayanda! I want to book:%0AName: "+name+"%0APhone: "+phone+"%0AService: "+service+"%0ADate: "+date;
+window.open("https://wa.me/27761299156?text="+msg,"_blank");
+}
+</script>
 
 </body>
 </html>
